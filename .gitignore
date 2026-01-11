@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# MARS/MIPS
+*.mhtml
+*.txt
+!*.asm
